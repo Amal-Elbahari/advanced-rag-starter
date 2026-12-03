@@ -1,0 +1,1 @@
+Retrieval-Augmented Generation combines information retrieval with text generation. A RAG system splits documents into chunks and converts them into vector embeddings. When a user asks a question, the system retrieves relevant chunks and passes them as context to a language model. This grounds the answer in a knowledge base and allows users to inspect the source passages.
